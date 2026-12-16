@@ -905,3 +905,22 @@ body.job-modal-open{overflow:hidden;}
     font-size:4.6vw !important;
   }
 }
+
+
+/* NELC image panel */
+.nelc-mark {
+  padding: 0 !important;
+  background: none !important;
+  overflow: hidden;
+  aspect-ratio: 1 / 1;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.nelc-mark img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
