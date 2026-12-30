@@ -945,3 +945,13 @@ body.job-modal-open{overflow:hidden;}
  .work-mega .nav-submenu{position:static;display:none;min-width:0;max-width:none;padding:0 0 0 12px;background:transparent;box-shadow:none;}
  .work-mega .nav-subdrop.open>.nav-submenu{display:block;}
 }
+/* Nested submenu support for Past Projects/Programs */
+.nav-drop-menu.tall>.nav-subdrop{position:relative;}
+.nav-drop-menu.tall .nav-sub-trigger{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+.nav-drop-menu.tall .nav-sub-trigger span{font-size:23px;line-height:1;font-weight:300;flex:none;}
+.nav-drop-menu.tall .nav-submenu{position:absolute;top:0;left:100%;display:none;min-width:250px;max-width:285px;padding:8px;background:#07563f;box-shadow:0 18px 38px rgba(0,0,0,.18);z-index:60;}
+.nav-drop-menu.tall .nav-subdrop:hover>.nav-submenu,.nav-drop-menu.tall .nav-subdrop:focus-within>.nav-submenu,.nav-drop-menu.tall .nav-subdrop.open>.nav-submenu{display:block;}
+@media(max-width:900px){
+ .nav-drop-menu.tall .nav-submenu{position:static;display:none;min-width:0;max-width:none;padding:0 0 0 12px;background:transparent;box-shadow:none;}
+ .nav-drop-menu.tall .nav-subdrop.open>.nav-submenu{display:block;}
+}
