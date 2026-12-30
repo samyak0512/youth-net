@@ -77,6 +77,20 @@
     });
   });
 
+
+  // Past Projects nested submenu tap support on mobile.
+  document.querySelectorAll('.nav-drop-menu.tall .nav-subdrop > .nav-sub-trigger').forEach(function(trigger){
+    trigger.addEventListener('click', function(e){
+      if(!navMq.matches) return;
+      var submenu=trigger.parentElement.querySelector(':scope > .nav-submenu');
+      if(!submenu) return;
+      e.preventDefault();
+      trigger.parentElement.classList.toggle('open');
+      var root=trigger.closest('.nav-drop-menu');
+      if(root && root.closest('.nav-drop') && root.closest('.nav-drop').classList.contains('open')) root.style.maxHeight='none';
+    });
+  });
+
   // ---- Mobile nav ----
   var toggle = document.getElementById('menuToggle');
   var nav = document.getElementById('primaryNav');
