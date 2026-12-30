@@ -61,6 +61,22 @@
   if(top) wovenBand(top);
   if(bottom) wovenBand(bottom, {colors:['#BF2026','#FCB92B','#25BCB5','#0E553D']});
 
+
+  // ---- Nested Our Work mega-menu (mobile tap) ----
+  document.querySelectorAll('.nav-subdrop > .nav-sub-trigger').forEach(function(trigger){
+    trigger.addEventListener('click', function(e){
+      if(!navMq.matches) return;
+      var parent=trigger.parentElement, submenu=parent.querySelector(':scope > .nav-submenu');
+      if(!submenu) return;
+      e.preventDefault();
+      parent.classList.toggle('open');
+      var outer=parent.closest('.nav-drop-menu');
+      if(outer && outer.closest('.nav-drop') && outer.closest('.nav-drop').classList.contains('open')){
+        outer.style.maxHeight='none';
+      }
+    });
+  });
+
   // ---- Mobile nav ----
   var toggle = document.getElementById('menuToggle');
   var nav = document.getElementById('primaryNav');
