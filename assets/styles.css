@@ -1085,3 +1085,23 @@ body.job-modal-open{overflow:hidden;}
   nav.primary>.nav-drop:not(.open)>.nav-drop-menu{display:none !important;}
   nav.primary>.nav-drop.open>.nav-drop-menu{display:block !important;}
 }
+
+/* Training programme cards: text-led layout without image placeholders */
+.training-listing-grid{align-items:stretch;}
+.training-listing-card{display:flex;flex-direction:column;align-items:flex-start;min-height:300px;padding:28px 28px 24px;}
+.training-listing-card h3{margin:10px 0 12px;line-height:1.22;}
+.training-listing-card p{margin:0 0 18px;line-height:1.65;flex:1;}
+.training-listing-card .dur{display:block;margin:0 0 20px;}
+.training-listing-card .training-card-cta{display:inline-flex;align-items:center;gap:10px;margin-top:auto;text-decoration:none;}
+.training-card-cta .btn-arrow{display:inline-block;}
+.training-listing-card:hover{transform:translateY(-3px);transition:transform .2s ease,box-shadow .2s ease;}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px;}
+.form-grid .form-field{display:flex;flex-direction:column;gap:6px;}
+.form-grid .form-field:has(textarea),.form-grid button{grid-column:1/-1;}
+.form-grid label{font-size:12px;font-weight:600;}
+.form-grid input,.form-grid textarea{width:100%;box-sizing:border-box;padding:12px;border:1px solid var(--line);background:#fff;border-radius:var(--radius);font:inherit;}
+@media(max-width:700px){
+ .training-listing-card{min-height:0;padding:22px;}
+ .form-grid{grid-template-columns:1fr;}
+ .form-grid .form-field,.form-grid button{grid-column:1;}
+}
